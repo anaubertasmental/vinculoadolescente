@@ -1,0 +1,360 @@
+<div id="vinculo-aceleradora">
+  <style>
+    #vinculo-aceleradora{
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f7f8fc;
+      padding: 24px;
+      border-radius: 24px;
+      color: #1f2a44;
+      max-width: 1100px;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+
+    #vinculo-aceleradora *{
+      box-sizing: border-box;
+    }
+
+    #vinculo-aceleradora .va-header{
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    #vinculo-aceleradora .va-title{
+      font-size: 2rem;
+      font-weight: 800;
+      color: #1d2f6f;
+      margin-bottom: 8px;
+    }
+
+    #vinculo-aceleradora .va-subtitle{
+      font-size: 1rem;
+      color: #5d6885;
+    }
+
+    #vinculo-aceleradora .va-week{
+      background: #ffffff;
+      border: 1px solid #dfe5f2;
+      border-radius: 20px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(29,47,111,0.06);
+    }
+
+    #vinculo-aceleradora details{
+      border-radius: 20px;
+    }
+
+    #vinculo-aceleradora summary{
+      list-style: none;
+      cursor: pointer;
+      padding: 20px 24px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #1d2f6f;
+      background: linear-gradient(90deg, #eef2ff 0%, #f7f8fc 100%);
+      border-bottom: 1px solid #e8ecf7;
+    }
+
+    #vinculo-aceleradora summary::-webkit-details-marker{
+      display: none;
+    }
+
+    #vinculo-aceleradora .summary-flex{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    #vinculo-aceleradora .week-focus{
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #6a7392;
+      background: #ffffff;
+      border: 1px solid #dfe5f2;
+      padding: 8px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    #vinculo-aceleradora .week-content{
+      padding: 22px;
+    }
+
+    #vinculo-aceleradora .week-intro{
+      background: #f8faff;
+      border-left: 5px solid #4c63d2;
+      padding: 16px 18px;
+      border-radius: 14px;
+      margin-bottom: 18px;
+      color: #31405f;
+      line-height: 1.55;
+    }
+
+    #vinculo-aceleradora .days-grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    #vinculo-aceleradora .day-card{
+      background: #ffffff;
+      border: 1px solid #e4e8f3;
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+    }
+
+    #vinculo-aceleradora .day-date{
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #7a84a0;
+      margin-bottom: 6px;
+    }
+
+    #vinculo-aceleradora .day-title{
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1f2a44;
+      margin-bottom: 12px;
+    }
+
+    #vinculo-aceleradora .item{
+      margin-bottom: 10px;
+      line-height: 1.45;
+      color: #3b4661;
+      font-size: 0.95rem;
+    }
+
+    #vinculo-aceleradora .item strong{
+      color: #1d2f6f;
+    }
+
+    #vinculo-aceleradora .expert-note{
+      background: #fff7e8;
+      border: 1px solid #f1d48a;
+      color: #5e4a16;
+      border-radius: 16px;
+      padding: 16px 18px;
+      line-height: 1.55;
+      font-size: 0.96rem;
+    }
+
+    @media (max-width: 700px){
+      #vinculo-aceleradora{
+        padding: 16px;
+      }
+
+      #vinculo-aceleradora .va-title{
+        font-size: 1.55rem;
+      }
+
+      #vinculo-aceleradora .summary-flex{
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+
+  <div class="va-header">
+    <div class="va-title">🚀 Planificador de Aceleración 2026</div>
+    <div class="va-subtitle">Programa Vínculo Adolescente · Abril 2026</div>
+  </div>
+
+  <div class="va-week">
+    <details open>
+      <summary>
+        <div class="summary-flex">
+          <span>Semana 1 · 6 - 12 de abril · El Pilar del Tiempo de Calidad</span>
+          <span class="week-focus">Vortex semanal: Autonomía</span>
+        </div>
+      </summary>
+      <div class="week-content">
+        <div class="week-intro">
+          El “Tiempo de Calidad” requiere presencia absoluta y 0% pantallas. No importa tanto la cantidad de horas como la calidad de la atención. Buscamos crear recuerdos comunes y lenguaje compartido.
+        </div>
+
+        <div class="days-grid">
+          <div class="day-card">
+            <div class="day-date">06/04/2026</div>
+            <div class="day-title">Día 1 · Prueba 1 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Informar. Explicar nueva norma de autonomía, por ejemplo poner la lavadora.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Paseo sin móviles con escucha activa, sin juicios ni opiniones.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">07/04/2026</div>
+            <div class="day-title">Día 2 · Prueba 2 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Esperar. Observar si realiza la tarea sin recordatorios.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Planificar un objetivo común, como arreglar algo roto en casa juntos.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">08/04/2026</div>
+            <div class="day-title">Día 3 · Prueba 3 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Aplicar consecuencia. Si no lo hace, no hay privilegio.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Sobremesa de calidad interesándote por sus gustos.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">09/04/2026</div>
+            <div class="day-title">Día 4 · Prueba 4 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Nueva propuesta. Bajar el listón para que gane.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Construir algo juntos que fomente la charla.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">10/04/2026</div>
+            <div class="day-title">Día 5 · Prueba 5 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Informar. Establecer precios iniciales de privilegios básicos.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Cocinar una receta especial compartiendo anécdotas de infancia.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">11/04/2026</div>
+            <div class="day-title">Día 6 · Prueba 6 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Esperar. No intervenir aunque veas que va a fallar.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Sorpresa bestia: viaje relámpago o salida original.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">12/04/2026</div>
+            <div class="day-title">Día 7 · Prueba 7 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Aplicar consecuencia con firmeza absoluta ante el enfado.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Generar complicidad validando sus sentimientos sin corregirlos.</div>
+          </div>
+        </div>
+
+        <div class="expert-note">
+          <strong>Nota de experto:</strong> Cuidado con la sombra de este pilar: el aislamiento y el rechazo. Si tu hijo te priva de su presencia, probablemente te está pidiendo tu presencia de otra manera.
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="va-week">
+    <details>
+      <summary>
+        <div class="summary-flex">
+          <span>Semana 2 · 13 - 19 de abril · El Pilar del Toque Físico</span>
+          <span class="week-focus">Vortex semanal: Complicidad</span>
+        </div>
+      </summary>
+      <div class="week-content">
+        <div class="week-intro">
+          El contacto físico genera oxitocina y refuerza el vínculo. Evita la infantilización y busca formas de contacto que transmitan poder, juego y conexión.
+        </div>
+
+        <div class="days-grid">
+          <div class="day-card">
+            <div class="day-date">13/04/2026</div>
+            <div class="day-title">Día 8 · Prueba 8 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Informar. Definir la norma inquebrantable del respeto.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Implementar play fight con reglas claras de seguridad.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">14/04/2026</div>
+            <div class="day-title">Día 9 · Prueba 9 (Ciclo 1)</div>
+            <div class="item"><strong>Tarea:</strong> Esperar. Evaluar la reacción ante el límite del respeto.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Juego de quitarse los calcetines para activar risa y oxitocina.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">15/04/2026</div>
+            <div class="day-title">Día 10 · Evaluación Ciclo 1</div>
+            <div class="item"><strong>Tarea:</strong> Revisar si estamos en Chanchullero 1.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Guerra de almohadas y descarga lúdica.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">16/04/2026</div>
+            <div class="day-title">Día 1 · Prueba 1 (Ciclo 2)</div>
+            <div class="item"><strong>Tarea:</strong> Informar. Iniciar ciclo con enfoque en complicidad.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Masaje breve en hombros durante estudio o descanso.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">17/04/2026</div>
+            <div class="day-title">Día 2 · Prueba 2 (Ciclo 2)</div>
+            <div class="item"><strong>Tarea:</strong> Esperar. Usar la técnica de la inocencia si hay fricción.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Choque de manos firme o palmada afectuosa tras un logro.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">18/04/2026</div>
+            <div class="day-title">Día 3 · Prueba 3 (Ciclo 2)</div>
+            <div class="item"><strong>Tarea:</strong> Aplicar consecuencia. Si hay falta de respeto, cerrar tienda.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Sofá compartido con contacto lateral de hombro o brazo.</div>
+          </div>
+
+          <div class="day-card">
+            <div class="day-date">19/04/2026</div>
+            <div class="day-title">Día 4 · Prueba 4 (Ciclo 2)</div>
+            <div class="item"><strong>Tarea:</strong> Nueva propuesta. “Si hablas bien, la tienda se abre en 5 min”.</div>
+            <div class="item"><strong>Enfoque de amor:</strong> Abrazo sincero de llegada sosteniendo 5 segundos extra.</div>
+          </div>
+        </div>
+
+        <div class="expert-note">
+          <strong>Nota de experto:</strong> La sombra del toque físico es la agresión. En el juego físico, deja reglas de seguridad no negociables.
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="va-week">
+    <details>
+      <summary>
+        <div class="summary-flex">
+          <span>Semana 3 · 20 - 26 de abril · El Pilar de los Detalles</span>
+          <span class="week-focus">Vortex semanal: Nuevas habilidades</span>
+        </div>
+      </summary>
+      <div class="week-content">
+        <div class="week-intro">
+          Los detalles demuestran presencia, creatividad y sorpresa. No se trata de comprar obediencia, sino de regalar atención.
+        </div>
+        <div class="days-grid">
+          <div class="day-card"><div class="day-date">20/04/2026</div><div class="day-title">Día 5</div><div class="item"><strong>Tarea:</strong> Nueva habilidad.</div><div class="item"><strong>Enfoque de amor:</strong> Post-it motivador inesperado.</div></div>
+          <div class="day-card"><div class="day-date">21/04/2026</div><div class="day-title">Día 6</div><div class="item"><strong>Tarea:</strong> No presionar.</div><div class="item"><strong>Enfoque de amor:</strong> Traer su snack favorito porque te acordaste de él o ella.</div></div>
+          <div class="day-card"><div class="day-date">22/04/2026</div><div class="day-title">Día 7</div><div class="item"><strong>Tarea:</strong> Aplicar consecuencia.</div><div class="item"><strong>Enfoque de amor:</strong> Configurar alertas sobre sus intereses.</div></div>
+          <div class="day-card"><div class="day-date">23/04/2026</div><div class="day-title">Día 8</div><div class="item"><strong>Tarea:</strong> Ajustar la tarea al éxito.</div><div class="item"><strong>Enfoque de amor:</strong> Compartir un secreto personal en diada.</div></div>
+          <div class="day-card"><div class="day-date">24/04/2026</div><div class="day-title">Día 9</div><div class="item"><strong>Tarea:</strong> Diferenciar derechos y privilegios.</div><div class="item"><strong>Enfoque de amor:</strong> Despertar con su música favorita.</div></div>
+          <div class="day-card"><div class="day-date">25/04/2026</div><div class="day-title">Día 10</div><div class="item"><strong>Tarea:</strong> Evaluación del ciclo.</div><div class="item"><strong>Enfoque de amor:</strong> Enviar meme o noticia de su interés.</div></div>
+          <div class="day-card"><div class="day-date">26/04/2026</div><div class="day-title">Día 1</div><div class="item"><strong>Tarea:</strong> Presentar el cuadrante de responsabilidad.</div><div class="item"><strong>Enfoque de amor:</strong> Regalo creativo hecho a mano.</div></div>
+        </div>
+        <div class="expert-note">
+          <strong>Nota de experto:</strong> La sombra de los detalles es dañar aquello que la otra persona valora. Respeta sus pertenencias con rigor.
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="va-week">
+    <details>
+      <summary>
+        <div class="summary-flex">
+          <span>Semana 4 · 27 - 30 de abril · El Pilar de los Actos de Servicio</span>
+          <span class="week-focus">Vortex semanal: Ayuda / Servicio</span>
+        </div>
+      </summary>
+      <div class="week-content">
+        <div class="week-intro">
+          Un acto de servicio consiste en quitarle una responsabilidad propia para transmitir amor altruista. Conviene explicitarlo: “Hoy lo hago yo porque te quiero”.
+        </div>
+        <div class="days-grid">
+          <div class="day-card"><div class="day-date">27/04/2026</div><div class="day-title">Día 2</div><div class="item"><strong>Tarea:</strong> Ver cómo gestiona sus puntos en el banco.</div><div class="item"><strong>Enfoque de amor:</strong> Liberarle de una tarea concreta por amor.</div></div>
+          <div class="day-card"><div class="day-date">28/04/2026</div><div class="day-title">Día 3</div><div class="item"><strong>Tarea:</strong> Aplicar consecuencia si gasta todo.</div><div class="item"><strong>Enfoque de amor:</strong> Preparar su cena favorita sin motivo especial.</div></div>
+          <div class="day-card"><div class="day-date">29/04/2026</div><div class="day-title">Día 4</div><div class="item"><strong>Tarea:</strong> Ofrecer tareas extra para ganar puntos.</div><div class="item"><strong>Enfoque de amor:</strong> Hacer la cama o recoger su cuarto como regalo explícito.</div></div>
+          <div class="day-card"><div class="day-date">30/04/2026</div><div class="day-title">Día 5</div><div class="item"><strong>Tarea:</strong> Evaluación mensual.</div><div class="item"><strong>Enfoque de amor:</strong> Día de Rey para cerrar el mes con conexión.</div></div>
+        </div>
+        <div class="expert-note">
+          <strong>Nota de experto:</strong> La sombra del acto de servicio es generar caos en el espacio del otro. Evita ensuciar o desordenar si quieres que se sienta cuidado.
+        </div>
+      </div>
+    </details>
+  </div>
+</div>
